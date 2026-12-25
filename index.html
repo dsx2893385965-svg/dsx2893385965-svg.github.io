@@ -1,18 +1,57 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shixuan Dai — Portfolio</title>
-<link rel="canonical" href="https://shixuan-dai-design.familiargait4.chatgpt.site/">
-<meta name="referrer" content="no-referrer">
-<script>
-const destination = new URL("https://shixuan-dai-design.familiargait4.chatgpt.site/");
-if (/^#(intro|home|work|about|contact|project\/[a-z0-9-]+)$/.test(location.hash)) destination.hash=location.hash;
-location.replace(destination.href);
-</script>
-<noscript><meta http-equiv="refresh" content="0;url=https://shixuan-dai-design.familiargait4.chatgpt.site/"></noscript>
-<style>body{margin:0;min-height:100svh;display:grid;place-items:center;background:#f8f6ef;color:#0e2845;font:18px system-ui}main{width:min(85vw,630px);border-top:2px solid}h1{font:italic 900 clamp(2rem,8vw,5rem) Arial;margin:1rem 0}a{color:inherit;text-underline-offset:.32em}</style>
-</head>
-<body><main><h1>SHIXUAN DAI</h1><a href="https://shixuan-dai-design.familiargait4.chatgpt.site/">Open portfolio / 浏览作品集 →</a></main></body>
-</html>
+<html lang="en"><head>
+<meta name="robots" content="noimageindex, noarchive">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e2845"><meta name="description" content="Shixuan Dai’s portfolio of interaction, spatial and identity design, from a museum guide for children to a soft robotic companion for polar researchers.">
+<title>Shixuan Dai — Interaction & Spatial Design</title><link rel="icon" href="sd.svg"><link rel="preload" as="image" href="fallback.webp" fetchpriority="high"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+<link rel="stylesheet" href="show.css"><script src="show.js" defer></script><link rel="stylesheet" href="identity.css"><script src="cover.js?v=motion2" defer></script><link rel="stylesheet" href="sd.css?v=motion2"><link rel="preload" as="image" href="field.webp"></head><body>
+<a class="skip" href="#work" data-zh="跳转至作品">Skip to work</a>
+
+<header><div class="wrap top">
+<a class="logo" href="#intro" aria-label="Shixuan Dai"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1397 588" width="76" height="32" role="img" aria-label="Shixuan Dai">
+  <path fill="#0E2845" fill-rule="evenodd" d="M 590 588 L 855 0 L 1161 0 C 1315 0 1397 94 1397 216 C 1397 391 1256 588 1010 588 Z M 837 439 L 1013 439 C 1109 439 1189 331 1189 245 C 1189 178 1143 146 1085 146 L 969 146 Z M 0 588 L 97 433 L 445 433 C 506 433 520 368 460 368 L 272 368 C 171 368 110 311 110 230 C 110 118 235 0 383 0 L 820 0 L 753 148 L 375 148 C 323 148 301 211 361 211 L 567 211 C 632 211 675 232 697 273 L 586 519 C 544 565 494 588 438 588 Z"/>
+</svg><span class="signature"><b data-zh="戴诗轩">Shixuan Dai</b><span data-zh="交互与空间设计">Interaction &amp; Spatial Design</span></span></a>
+<nav id="primary"><a href="#intro" data-zh="首页">Home</a><a href="#home" data-zh="展廊">Showcase</a><a href="#work" data-zh="作品">Projects</a><a href="#about" data-zh="关于我">About</a><a class="contactMenu" href="#contact" data-zh="联系我">Contact</a></nav>
+<div class="actions"><button id="lang" aria-label="切换到中文">中文</button>
+<a class="reach" href="#contact" data-zh="联系我">Get in touch</a><button id="menu" aria-controls="primary" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div>
+</div></header>
+<main id="landing">
+<section id="intro" aria-labelledby="title"><div class="colorfield"></div><div class="edition"><span data-zh="交互与空间设计">Interaction &amp; Spatial Design</span><small data-zh="精选作品　2025–26">Selected work &nbsp; 2025–26</small></div>
+<h1 id="title"><span data-zh="戴">Shixuan</span> <em data-zh="诗轩">Dai.</em></h1>
+<img id="print" src="fallback.webp" alt=""><canvas id="bust" aria-hidden="true"></canvas><svg id="leaders" aria-hidden="true"></svg>
+<a class="tag" data-zh="会讲故事的博物馆" href="#project/living-museum">The Living Museum</a>
+<a class="tag" data-zh="拥抱静谧" href="#project/embrace-the-quiet">Embrace the Quiet</a>
+<a class="tag" data-zh="一起成长" href="#project/together-steps">Together Steps</a>
+<div class="lower"><div class="bio"><p data-zh="我为孩子设计博物馆探索体验，也做了一台会回应拥抱的柔性机器人。">I design for moments of discovery and care, from a museum visit to a robot’s embrace.</p><div class="actions"><a class="go" href="#home" data-zh="浏览作品">Explore work</a><button id="replay" data-zh="重播动效">Replay motion</button></div></div>
+<div class="dial"><div><i data-zh="化身太阳神的亚历山大">Alexander as Helios</i><div class="credit" data-zh="丹麦国家美术馆 · KAS283 · 公有领域">SMK · KAS283 · Public domain</div><div class="status"><span id="mode">Loading</span> &nbsp; <span id="angle"></span></div></div>
+<svg viewBox="0 0 80 80" fill="none" stroke="currentColor"><circle cx="40" cy="40" r="38" opacity=".35"/><circle cx="40" cy="40" r="32" stroke-width="5" stroke-dasharray="1 4.027"/><path d="M40 10V17 M40 63V70 M10 40H17 M63 40H70"/><g id="needle" stroke="#0e2845" stroke-width="1.8"><path d="M40 40V15"/><circle cx="40" cy="15" r="2" fill="#75e7bf"/><circle cx="40" cy="40" r="2"/></g></svg></div></div>
+</section>
+
+<section id="home" aria-roledescription="carousel" aria-label="Selected projects">
+<div id="sky" aria-hidden="true"><canvas id="tide"></canvas></div><div class="deckTop"><h2 data-zh="作品展廊">Showcase</h2><div><a href="#intro" data-zh="首页">Home</a><button id="deckLang" data-zh="EN">中文</button><button id="fullscreen" class="expand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span>Fullscreen</span></button></div></div>
+<div class="reel">
+<div id="track"></div>
+<button id="previousProject" class="turn before" aria-label="Previous project"><svg viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></svg></button>
+<button id="nextProject" class="turn after" aria-label="Next project"><svg viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></svg></button>
+</div>
+<div class="console">
+<div class="position" aria-hidden="true"><span id="place">01</span><span class="trackLine"><i></i></span><span id="total">06</span></div>
+<div class="rail" role="group" aria-label="Project thumbnails"></div>
+<button class="playback" id="play"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" opacity=".23"/><circle id="timer" cx="22" cy="22" r="20" pathLength="1"/><path class="pauseIcon" d="M18 16v12M26 16v12"/><path class="playIcon" d="m18 15 11 7-11 7Z"/></svg><span>Pause</span></button>
+</div>
+</section>
+<section id="work" class="wrap"><div class="sectiontop"><h2 data-zh="精选作品">Selected work</h2>
+<div class="filters" role="group" aria-label="Filter projects"><button data-cat="all" aria-pressed="true" data-zh="全部">All</button><button data-cat="interaction" aria-pressed="false" data-zh="交互">Interaction</button><button data-cat="spatial" aria-pressed="false" data-zh="空间">Spatial</button><button data-cat="identity" aria-pressed="false" data-zh="品牌">Identity</button></div></div>
+<div id="projects" aria-live="polite"></div></section>
+<section id="about" class="wrap about"><img src="portrait.webp" width="600" height="700" loading="lazy" alt="Shixuan Dai"><div><h2 data-zh="关于我">About me</h2>
+<p data-zh="我是戴诗轩，兰州大学威尔士学院环境设计专业学生。学习空间设计时，我常观察人们在哪里停下脚步、怎样找到方向。现在，我也带着这些问题做交互设计。">I’m Shixuan Dai, an Environmental Design student at Wales College, Lanzhou University. Studying public spaces taught me to notice where people pause and how they find their way. I bring those observations into interaction design.</p>
+<p data-zh="在数字敦煌 XR 工作坊，我负责交互设计，梳理参观路径，用 Figma 制作了五个界面原型，并参与 Unity 场景搭建。在儿童博物馆导览项目里，我用线索和故事引导孩子探索文物。">In the Digital Dunhuang XR workshop, I led interaction design, mapped the visitor journey, built five interface prototypes in Figma and helped develop scenes in Unity. In The Living Museum, I used clues and stories to help children explore objects on display.</p>
+<p data-zh="我希望在跨学科团队中从事交互设计，通过观察、制作原型和测试来改进日常体验。">I’m looking for interaction design opportunities where I can work with a multidisciplinary team to observe, prototype and test ideas.</p>
+<p class="rights" data-zh="仅供在线浏览。未经书面许可，请勿下载、转载或使用我的作品。">For viewing only. Please do not download, reproduce or reuse my work without written permission.</p></div></section>
+</main>
+<main id="case" hidden class="wrap"></main>
+<footer id="contact"><div class="wrap"><div class="sectiontop"><h2 data-zh="联系我">Get in touch</h2><a href="#intro" data-zh="回到首页">Back to top</a></div><a class="email" href="mailto:daishx2023@lzu.edu.cn">daishx2023@lzu.edu.cn</a><div class="end"><a class="seal" href="#intro" aria-label="Shixuan Dai"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1397 588" width="76" height="32" role="img" aria-label="Shixuan Dai">
+  <path fill="#f8f6ef" fill-rule="evenodd" d="M 590 588 L 855 0 L 1161 0 C 1315 0 1397 94 1397 216 C 1397 391 1256 588 1010 588 Z M 837 439 L 1013 439 C 1109 439 1189 331 1189 245 C 1189 178 1143 146 1085 146 L 969 146 Z M 0 588 L 97 433 L 445 433 C 506 433 520 368 460 368 L 272 368 C 171 368 110 311 110 230 C 110 118 235 0 383 0 L 820 0 L 753 148 L 375 148 C 323 148 301 211 361 211 L 567 211 C 632 211 675 232 697 273 L 586 519 C 544 565 494 588 438 588 Z"/>
+</svg></a><span>© 2026 Shixuan Dai</span><span data-zh="中国 · 兰州">Lanzhou, China</span></div><p class="rights" data-zh="作品仅供浏览。未经书面许可，请勿下载、复制、转载或用于商业用途。第三方素材遵循原有许可。">Portfolio for viewing only. No downloads, copying, redistribution or commercial use without written permission. Third-party materials retain their original licences.</p></div></footer>
+<dialog id="viewer" aria-label="Project image"><div class="toolrow"><span id="caption"></span><button id="zoom">Zoom</button><button id="close" data-zh="关闭">Close</button></div><div id="stage"><img id="full" alt=""></div><div class="paging"><button id="prev" data-zh="上一张">Previous</button><span id="count"></span><button id="next" data-zh="下一张">Next</button></div></dialog>
+</body></html>
